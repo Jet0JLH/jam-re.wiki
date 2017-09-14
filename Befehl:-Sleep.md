@@ -1,5 +1,3 @@
-# Befehl: Sleep
-
 ## Beschreibung
 **Sleep** ist dafür gedacht, eine Wartezeit im Skript zu ermöglichen.
 
