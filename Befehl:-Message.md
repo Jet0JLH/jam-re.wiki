@@ -1,5 +1,3 @@
-# Befehl: Message
-
 ## Beschreibung
 **Message** ist dafür gedacht, eine Textausgabe auf der Jam-re Konsole zu ermöglichen.
 
