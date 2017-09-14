@@ -1,5 +1,3 @@
-# Befehl: Title
-
 ## Beschreibung
 **Title** ist dafür gedacht, den Title des Skriptes festzulegen. Dies ändert außerdem auch den Anzeigenamen des Skriptes.
 
